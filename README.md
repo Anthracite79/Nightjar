@@ -4,6 +4,8 @@
 <p align="center"><b>Chord charts for bands, built for the stage.</b></p>
 <p align="center">Free · Open source (MIT) · Android</p>
 
+<p align="center"><img src="brand/screenshot.png" width="760" alt="Screenshot"></p>
+
 Nightjar is a chord-chart app for tablets on music stands. Charts are big, readable and dark enough for a dim stage. Transpose or capo with one tap. When the band leader turns the page, every tablet in the band follows over Wi-Fi.
 
 ## Who it's for
